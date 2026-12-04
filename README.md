@@ -1,2 +1,2 @@
 # 040
-Hadamard matrices over random matrix algebras (Teo and Codex)
+Continuous families of complex Hadamard matrices (Banica and Astra)
