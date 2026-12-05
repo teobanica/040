@@ -1,0 +1,12 @@
+Fano {1,2,4}             U+: orth 3e-16 same signs True X sym 1e-16 mu1+mu2=+3.8284 ||U||_1=17.970563 max Hessian eigenvalue -1.9142
+Fano {1,2,4}             U-: orth 1e-16 same signs True X sym 0e+00 mu1+mu2=+1.8284 ||U||_1=15.970563 max Hessian eigenvalue -0.9142
+squares mod 11           U+: orth 2e-16 same signs True X sym 2e-16 mu1+mu2=+4.4641 ||U||_1=35.641016 max Hessian eigenvalue -2.2320
+squares mod 11           U-: orth 4e-16 same signs True X sym 2e-16 mu1+mu2=+2.4641 ||U||_1=33.641016 max Hessian eigenvalue -1.2320
+{0,1,3,9} mod 13         U+: orth 4e-16 same signs True X sym 2e-16 mu1+mu2=+6.9282 ||U||_1=46.569219 max Hessian eigenvalue -3.4641
+{0,1,3,9} mod 13         U-: orth 1e-16 same signs True X sym 2e-16 mu1+mu2=-1.5359 ||U||_1=36.569219 max Hessian eigenvalue +0.7680
+Singer (15,7,3)          U+: orth 2e-16 same signs True X sym 5e-16 mu1+mu2=+5.0000 ||U||_1=57.000000 max Hessian eigenvalue -2.5000
+Singer (15,7,3)          U-: orth 2e-16 same signs True X sym 3e-16 mu1+mu2=+3.0000 ||U||_1=55.000000 max Hessian eigenvalue -1.5000
+squares mod 19           U+: orth 2e-16 same signs True X sym 3e-16 mu1+mu2=+5.4721 ||U||_1=81.498447 max Hessian eigenvalue -2.7360
+squares mod 19           U-: orth 2e-16 same signs True X sym 5e-16 mu1+mu2=+3.4721 ||U||_1=79.498447 max Hessian eigenvalue -1.7361
+{0,1,3,8,12,18} mod 31   U+: orth 3e-16 same signs True X sym 1e-15 mu1+mu2=+8.9443 ||U||_1=153.164079 max Hessian eigenvalue -4.4717
+{0,1,3,8,12,18} mod 31   U-: orth 8e-16 same signs True X sym 1e-15 mu1+mu2=-14.5279 ||U||_1=115.164079 max Hessian eigenvalue +7.2645

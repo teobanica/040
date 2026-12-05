@@ -1,0 +1,13 @@
+N=12 R(p=1)=50.3534: local minimum for all p, R(p=4)=51.2262, smallest eigenvalue 10.4292
+N=14 R(p=1)=1.6545: local minimum for all p, R(p=4)=1.6701, smallest eigenvalue 6.4293
+N=15 R(p=1)=0.8108: local minimum for all p, R(p=4)=0.8157, smallest eigenvalue 16.5583
+N=15 R(p=1)=45.1396: local minimum for all p, R(p=4)=47.1187, smallest eigenvalue 26.8499
+N=15 R(p=1)=79.9354: local minimum for all p, R(p=4)=82.4171, smallest eigenvalue 3.0395
+N=15 R(p=1)=39.5998: Newton fails at p=1.79, the smallest eigenvalue going to 0 before
+N=15 R(p=1)=6.5247: local minimum for all p, R(p=4)=6.6725, smallest eigenvalue 17.8865
+N=15 R(p=1)=31.8830: saddle point from p=3.90 on
+N=16 R(p=1)=24.5051: local minimum for all p, R(p=4)=24.8275, smallest eigenvalue 23.4504
+N=16 R(p=1)=2.0537: local minimum for all p, R(p=4)=2.0677, smallest eigenvalue 4.3857
+N=16 R(p=1)=104.5755: local minimum for all p, R(p=4)=109.9126, smallest eigenvalue 0.6535
+N=16 R(p=1)=0.8382: local minimum for all p, R(p=4)=0.8409, smallest eigenvalue 2.9467
+N=16 R(p=1)=32.5763: local minimum for all p, R(p=4)=32.8794, smallest eigenvalue 19.9703

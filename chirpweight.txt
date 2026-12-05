@@ -1,0 +1,15 @@
+Part 1: p, total chirp contribution to C_p, direct and by the formula
+p= 5  direct 2.1466252584e-02  formula 2.1466252584e-02  relative difference 8.1e-16
+p= 7  direct 1.3493109050e-04  formula 1.3493109050e-04  relative difference 7.8e-15
+p=11  direct 1.2787024315e-09  formula 1.2787024315e-09  relative difference 6.3e-15
+p=13  direct 1.0213988958e-11  formula 1.0213988958e-11  relative difference 7.8e-15
+p=17  direct 4.4737904815e-17  formula 4.4737904815e-17  relative difference 1.7e-14
+p=19  direct 7.5350213714e-22  formula 7.5350213714e-22  relative difference 1.4e-13
+p=23  direct 1.1621821651e-28  formula 1.1621821651e-28  relative difference 2.9e-13
+p=29  direct 2.2990417479e-38  formula 2.2990417479e-38  relative difference 2.8e-13
+p=31  direct 3.0335509016e-43  formula 3.0335509016e-43  relative difference 2.1e-13
+Part 2: p=1(4), fundamental unit eps, and log(P_-/P_+)/log(eps^2), which is the class number h
+p=229  eps=1.506637e+01  log(P_-/P_+)/log(eps^2)=3.000000000
+p=257  eps=3.203122e+01  log(P_-/P_+)/log(eps^2)=3.000000000
+p=401  eps=4.002498e+01  log(P_-/P_+)/log(eps^2)=5.000000000
+all the other primes p=1(4) below 410 give the value 1
