@@ -1,0 +1,29 @@
+  "title": "Circulant Hadamard matrices, old and new",
+  "description": "<p>This is a survey of the circulant Hadamard matrices, real, Butson and complex, with full proofs. The eigenvalues of such a matrix are given by a Fourier transform, and have constant modulus, and this brings in Fourier analysis, via the theorems of Gauss, Bj&ouml;rck, Backelin and Haagerup, and arithmetic, via the self-conjugacy and field descent methods of Turyn and Schmidt. We also discuss these matrices as ground states of a spin chain, whose partition function counts them at low temperature, with weights, when they are finitely many and nondegenerate, the spin models and subfactors associated to them, the circulant almost Hadamard matrices and the flat polynomials, the constructions of Williamson and Menon, using several circulants, or other groups, and the recently announced proof of the circulant Hadamard conjecture by OpenAI. Along the way, we prove a Fourier criterion for wildness, we classify the circulant matrices having 2 distinct entries, we make the counting theorem of Haagerup constructive, we recompute numerically all the cyclic 11-roots, we show that the PeCAN algorithm from signal processing, and its versions for the p-norms with 1 &le; p &lt; 2, are ascent algorithms whose fixed points are critical points on the unitary group, and we show that the energy of the spin chain and the 1-norm belong to a family of p-energies, having the same behavior around the ground states.</p><p>The record contains the paper, with its TeX source, and the Python programs used for the computations in it.</p>",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "creators": [
+    {
+      "name": "Banica, Teodor",
+      "affiliation": "CY Cergy Paris Université",
+      "orcid": "0000-0003-4680-0364"
+    },
+    {
+      "name": "Opus 5.5"
+    }
+  ],
+  "keywords": [
+    "circulant Hadamard matrix",
+    "complex Hadamard matrix",
+    "Butson matrix",
+    "cyclic n-roots",
+    "circulant Hadamard conjecture",
+    "Gauss sum",
+    "field descent",
+    "difference set",
+    "spin model",
+    "quantum permutation group",
+    "almost Hadamard matrix",
+    "flat polynomial"
+  ]
+}
